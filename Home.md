@@ -10,6 +10,11 @@ Sources used to assemble this
   - 29-Aug-1999 01:00 ftp://ftp.ibiblio.org/pub/X11/contrib/devel_tools/xmon.1.5.5.tar.gz
   - 03-Feb-2000 01:00 ftp://ftp.ibiblio.org/pub/X11/contrib/devel_tools/xmon.1.5.6.README
   - 03-Feb-2000 01:00 ftp://ftp.ibiblio.org/pub/X11/contrib/devel_tools/xmon.1.5.6.tar.gz
+- http://archive.debian.org/debian/pool/main/x/xmon/
+  - 2005-04-30 18:59 http://archive.debian.org/debian/pool/main/x/xmon/xmon_1.5.6.orig.tar.gz
+  - 2001-03-25 20:55 http://archive.debian.org/debian/pool/main/x/xmon/xmon_1.5.6-1.2.diff.gz
+  - 2003-01-02 22:32 http://archive.debian.org/debian/pool/main/x/xmon/xmon_1.5.6-1.3.diff.gz
+  - 2006-05-28 21:06 http://archive.debian.org/debian/pool/main/x/xmon/xmon_1.5.6-1.5.diff.gz
 - http://old-releases.ubuntu.com/ubuntu/pool/universe/x/xmon/
   - 2004-07-26 23:43 http://old-releases.ubuntu.com/ubuntu/pool/universe/x/xmon/xmon_1.5.6.orig.tar.gz
   - 2004-07-26 23:43 http://old-releases.ubuntu.com/ubuntu/pool/universe/x/xmon/xmon_1.5.6-1.3.diff.gz
