@@ -1,5 +1,13 @@
 .. because I like good old things ..
 
+> Notes:
+>
+> `git` has two fields on commits:  Author and Committer.
+> - "Author" was set according to `README` or `debian/changelog` with the date accordingly.
+> - "Committer" points to me and shows, when the commit was done into this repo.
+>
+> The empty starting commit is from https://github.com/hilbix/empty.git
+
 Sources used to assemble this
 
 - http://x.europnews.de/contrib/devel_tools/ as reference for historic dates
